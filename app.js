@@ -8,6 +8,7 @@ app.use(express.static(path.join(__dirname, 'public')))
 app.use(express.json())
 
 app.use('/api/v1', require('./routes/api/v1/menu'))
+app.use('/api/v1', require('./routes/api/v1/events'))
 
 app.use('/', require('./routes/pages/pages'))
 
