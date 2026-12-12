@@ -7,6 +7,8 @@ const port = 3000
 app.use(express.static(path.join(__dirname, 'public')))
 app.use(express.json())
 
+app.use('/api/v1', require('./routes/api/v1/menu'))
+
 app.use('/', require('./routes/pages/pages'))
 
 app.listen(port, () => {
