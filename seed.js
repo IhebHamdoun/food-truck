@@ -3,10 +3,10 @@ const getDb = require('./dbconnect')
 const menu = [
   { name: 'Tunisian Brika', description: 'Crispy fried pastry parcel filled with egg, tuna, parsley, capers and a touch of harissa.', price: 5.5, image: '/images/brika.jpg' },
   { name: 'Tunisian Fricasse', description: 'Golden fried bun stuffed with tuna, potato, olives, boiled egg and harissa.', price: 4.5, image: '/images/fricasse.jpg' },
-  { name: 'Tunisian Malfouf', description: 'Rolled flatbread wrap with grilled merguez, crispy fries, lettuce and harissa mayo.', price: 7.5, image: '/images/malfouf.jpg' },
-  { name: 'Tunisian Mtabga', description: 'Flaky folded flatbread griddled with egg, tuna, cheese, olives and harissa.', price: 6.0, image: '/images/mtabga.jpg' },
-  { name: 'Tunisian Tabouna', description: 'Warm clay-oven flatbread with spiced lamb, tomato, onion, mint and harissa.', price: 8.0, image: '/images/tabouna.jpg' },
-  { name: 'Tunisian Chapati', description: 'Soft griddled flatbread with grilled chicken, melted cheese, tomato, lettuce and garlic sauce.', price: 7.0, image: '/images/chapati.jpg' }
+  { name: 'Tunisian Malfouf', description: 'Rolled flatbread wrap with a choice of chicken, beef, or tuna, crispy fries, lettuce and harissa mayo.', price: 7.5, image: '/images/malfouf.jpg' },
+  { name: 'Tunisian Kafteji', description: 'Chopped fried peppers, potato, tomato, and eggs with harissa, tucked into a warm baguette', price: 6.0, image: '/images/kafteji.jpg' },
+  { name: 'Tunisian Tabouna', description: 'Warm clay-oven flatbread with spiced lamb, beef, or chicken, tomato, onion, mint and harissa.', price: 8.0, image: '/images/tabouna.jpg' },
+  { name: 'Tunisian Chapati', description: 'Soft griddled flatbread with grilled chicken, or tuna, melted cheese, tomato, lettuce and garlic sauce.', price: 7.0, image: '/images/chapati.jpg' }
 ]
 
 const events = [
