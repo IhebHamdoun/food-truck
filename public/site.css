@@ -7,7 +7,6 @@
   --accent-dark: #083766;
   --red: #c8402a;
   --red-dark: #a73220;
-  --gold: #d98a1a;
   --muted: #5a6b82;
 }
 
@@ -21,6 +20,9 @@ body {
   color: var(--ink);
   font-family: Georgia, 'Times New Roman', serif;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -51,6 +53,12 @@ a:hover {
   font-style: italic;
 }
 
+.flag {
+  height: 2em;
+  vertical-align: -0.8em;
+  border-radius: 2px;
+}
+
 .site-header nav a {
   color: #fff;
   margin: 0 0.75rem;
@@ -64,6 +72,8 @@ a:hover {
 }
 
 .page {
+  flex: 1;
+  width: 100%;
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem 1.25rem 3rem;
@@ -77,16 +87,19 @@ h2 {
   margin-top: 0;
   padding-bottom: 0.4rem;
   color: var(--accent);
-  border-bottom: 3px solid var(--gold);
+  text-align: center;
+  border-bottom: 3px solid var(--red);
 }
 
 .menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.25rem;
 }
 
 .card {
+  flex: 0 1 260px;
   background-color: var(--card);
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -154,7 +167,7 @@ h2 {
 
 .details {
   max-width: 520px;
-  margin: 0 0 1.5rem;
+  margin: 0 auto 1.5rem;
   padding: 1rem 1.25rem;
   background-color: var(--card);
   border: 1px solid var(--line);
@@ -174,6 +187,7 @@ form {
   display: grid;
   gap: 0.9rem;
   max-width: 520px;
+  margin: 0 auto;
   padding: 1.25rem;
   background-color: var(--card);
   border: 1px solid var(--line);
@@ -214,6 +228,7 @@ button:hover {
 }
 
 .message {
+  text-align: center;
   min-height: 1.5rem;
   color: var(--accent-dark);
   font-weight: bold;
