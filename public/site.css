@@ -1,11 +1,14 @@
 :root {
-  --ink: #2b2a28;
-  --paper: #fff8ee;
+  --ink: #14253d;
+  --paper: #fffaf3;
   --card: #ffffff;
-  --line: #e6d9c4;
-  --accent: #c0392b;
-  --accent-dark: #962d22;
-  --muted: #6b6258;
+  --line: #cfdcef;
+  --accent: #0b4a8a;
+  --accent-dark: #083766;
+  --red: #c8402a;
+  --red-dark: #a73220;
+  --gold: #d98a1a;
+  --muted: #5a6b82;
 }
 
 * {
@@ -30,6 +33,9 @@ a:hover {
 
 .site-header {
   background-color: var(--accent);
+  background-image: linear-gradient(rgba(8, 55, 102, 0.78), rgba(8, 55, 102, 0.78)), url('/images/tile-blue.jpg');
+  background-size: auto, 180px;
+  border-bottom: 6px solid var(--red);
   color: #fff;
   text-align: center;
   padding: 2rem 1rem 1.25rem;
@@ -71,7 +77,7 @@ h2 {
   margin-top: 0;
   padding-bottom: 0.4rem;
   color: var(--accent);
-  border-bottom: 2px solid var(--line);
+  border-bottom: 3px solid var(--gold);
 }
 
 .menu-grid {
@@ -106,7 +112,7 @@ h2 {
 
 .card .price {
   margin-bottom: 1rem;
-  color: var(--accent);
+  color: var(--red);
   font-weight: bold;
 }
 
@@ -130,7 +136,7 @@ h2 {
 }
 
 .event-link:hover {
-  background-color: #fdeede;
+  background-color: #eaf1fb;
 }
 
 .event-name {
@@ -195,7 +201,7 @@ input:focus {
 button {
   padding: 0.65rem 1.2rem;
   color: #fff;
-  background-color: var(--accent);
+  background-color: var(--red);
   border: none;
   border-radius: 6px;
   font: inherit;
@@ -204,7 +210,7 @@ button {
 }
 
 button:hover {
-  background-color: var(--accent-dark);
+  background-color: var(--red-dark);
 }
 
 .message {
@@ -215,10 +221,11 @@ button:hover {
 
 footer {
   padding: 1.5rem;
-  color: var(--muted);
+  color: var(--accent-dark);
   text-align: center;
   font-size: 0.9rem;
-  border-top: 1px solid var(--line);
+  font-weight: bold;
+  background-image: linear-gradient(rgba(255, 250, 243, 0.88), rgba(255, 250, 243, 0.88)), url('/images/tile-cream.jpg');
+  background-size: auto, 180px;
+  border-top: 4px solid var(--red);
 }
-
-

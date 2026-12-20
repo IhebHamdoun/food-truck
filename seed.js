@@ -1,11 +1,12 @@
 const getDb = require('./dbconnect')
 
 const menu = [
-  { name: 'Carne Asada Tacos', description: 'Grilled steak, onion, cilantro and lime on warm corn tortillas.', price: 4.5, image: '/images/carne-asada.jpg' },
-  { name: 'Pollo Asado Tacos', description: 'Marinated chicken with pineapple, onion and cilantro.', price: 4.0, image: '/images/pollo-asado.jpg' },
-  { name: 'Baja Fish Tacos', description: 'Crispy fish, cabbage slaw and chipotle crema.', price: 5.0, image: '/images/fish-taco.jpg' },
-  { name: 'Loaded Nachos', description: 'Tortilla chips, queso, black beans, jalapenos and pico de gallo.', price: 8.5, image: '/images/nachos.jpg' },
-  { name: 'Horchata', description: 'Cold, creamy rice drink with cinnamon.', price: 3.0, image: '/images/horchata.jpg' }
+  { name: 'Tunisian Brika', description: 'Crispy fried pastry parcel filled with egg, tuna, parsley, capers and a touch of harissa.', price: 5.5, image: '/images/brika.jpg' },
+  { name: 'Tunisian Fricasse', description: 'Golden fried bun stuffed with tuna, potato, olives, boiled egg and harissa.', price: 4.5, image: '/images/fricasse.jpg' },
+  { name: 'Tunisian Malfouf', description: 'Rolled flatbread wrap with grilled merguez, crispy fries, lettuce and harissa mayo.', price: 7.5, image: '/images/malfouf.jpg' },
+  { name: 'Tunisian Mtabga', description: 'Flaky folded flatbread griddled with egg, tuna, cheese, olives and harissa.', price: 6.0, image: '/images/mtabga.jpg' },
+  { name: 'Tunisian Tabouna', description: 'Warm clay-oven flatbread with spiced lamb, tomato, onion, mint and harissa.', price: 8.0, image: '/images/tabouna.jpg' },
+  { name: 'Tunisian Chapati', description: 'Soft griddled flatbread with grilled chicken, melted cheese, tomato, lettuce and garlic sauce.', price: 7.0, image: '/images/chapati.jpg' }
 ]
 
 const events = [
